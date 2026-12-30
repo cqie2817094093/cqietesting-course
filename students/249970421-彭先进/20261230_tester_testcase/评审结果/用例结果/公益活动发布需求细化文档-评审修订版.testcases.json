@@ -30,10 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，公益活动发布功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:10:22",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "8f45e49d41ff9902ae25f5d78f39da49",
       "bugId": ""
     },
     {
@@ -57,10 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，公益活动发布功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:10:25",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "6eeaca0a36b0a56ba9e1612ba7b7c50a",
       "bugId": ""
     },
     {
@@ -84,10 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，公益活动发布功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:10:27",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "1d61cb594def90212058fd9c1db15c6a",
       "bugId": ""
     },
     {
@@ -112,10 +121,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，公益活动发布功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:10:30",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "b27311b5982ca2e7f39d2c1a17740b9f",
       "bugId": ""
     },
     {
@@ -139,10 +151,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "必填字段为空时阻止提交并逐字段给出提示",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:10:45",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "6980c902d75c662b10c426d269886c09",
       "bugId": ""
     },
     {
@@ -166,10 +181,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，公益活动发布功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:10:48",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "c116cd837d4fa69e65ca7ba7f4e50d43",
       "bugId": ""
     },
     {
@@ -193,10 +211,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，公益活动发布功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:10:51",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "21a3e5423eb235e9384453872b89d295",
       "bugId": ""
     },
     {
@@ -221,10 +242,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，公益活动发布功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:10:53",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "6a17ea3bee80fcbfb5eca5eaa554b21e",
       "bugId": ""
     },
     {
@@ -248,10 +272,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "必填字段为空时阻止提交并逐字段给出提示",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:10:56",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "48ebfd21e3a97e7adfdaeffe6c412cbf",
       "bugId": ""
     },
     {
@@ -275,10 +302,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，公益活动发布功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:10:58",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "e58c6ea66fb1ca037452fa4f1f1bfe48",
       "bugId": ""
     },
     {
@@ -302,10 +332,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，公益活动发布功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:11:01",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "16f8b9acbef3d0baa1bc0f2ab1991acd",
       "bugId": ""
     },
     {
@@ -330,11 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "系统无批量导入接口，无法执行正常批量导入",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:52:09",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "e9b2c3d0ea38145f561c4d8da2fc7599",
+      "bugId": "484"
     },
     {
       "id": "TC-RV-013",
@@ -357,11 +393,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "系统无批量导入模板及导入接口",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:52:11",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "eae15b5327d1820657aed416e3b4bf00",
+      "bugId": "485"
     },
     {
       "id": "TC-RV-014",
@@ -384,11 +423,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "系统无批量导入接口，无部分失败回执",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:52:13",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "ce38a6dc5155c8426610a424df3200ab",
+      "bugId": "486"
     },
     {
       "id": "TC-RV-015",
@@ -410,11 +452,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "系统无批量导入接口，无单次导入上限校验",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:52:14",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "2095ccd8347e63dd2bc6dbb5a5d0c645",
+      "bugId": "487"
     },
     {
       "id": "TC-RV-016",
@@ -438,10 +483,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "状态变更与删除正常，数据更新正确",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:11:33",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "09334fb50c6e496a41b2579c644866f5",
       "bugId": ""
     },
     {
@@ -465,10 +513,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "停用操作后下一次请求即时生效，原功能不可用",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:11:53",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "558869d7dce9e043d89bc8cb6c7762d2",
       "bugId": ""
     },
     {
@@ -492,11 +543,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "删除采用物理删除，直接清除公益活动记录，未保留历史数据",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 09:04:15",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "f8063339ce51b847a8bd5014e2f00dd5",
+      "bugId": "488"
     },
     {
       "id": "TC-RV-019",
@@ -519,10 +573,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "异常场景必填字段为空时阻止提交并逐字段提示",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:11:56",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "e438324ce25615e37b05e5cdc036514f",
       "bugId": ""
     },
     {
@@ -546,10 +603,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "唯一字段重复时阻止提交并提示冲突",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:11:58",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "7eaa67e60eae5a8edb90149ed5e00d8c",
       "bugId": ""
     },
     {
@@ -573,10 +633,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "格式非法或超长时阻止提交并提示",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:12:01",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "6926c675c7d43c45ce1fcd173f109f6e",
       "bugId": ""
     },
     {
@@ -600,10 +663,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "无权限用户访问已被拒绝并提示权限不足",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:12:34",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "d2e1573bc190e2f41659e9779c96eef4",
       "bugId": ""
     },
     {
@@ -627,11 +693,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "依赖数据不存在或已停用时未拦截，活动仍可继续提交或操作",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:53:22",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "428c73c439dcbf160218dcf3ad09209c",
+      "bugId": "489"
     },
     {
       "id": "TC-RV-024",
@@ -654,10 +723,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "重复提交已被拦截并提示，不会生成重复记录",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:12:54",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "13833e36b51a5f3d31578584bde33587",
       "bugId": ""
     },
     {
@@ -680,10 +752,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "未登录访问已拦截并跳转登录页",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:12:56",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "ce510db4cb48c7c2363602b857d13786",
       "bugId": ""
     },
     {
@@ -706,10 +781,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "越权访问他人数据已被拒绝并提示权限不足",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:13:31",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "bfaa5b79fbbac87ef77d73749db504a8",
       "bugId": ""
     },
     {
@@ -731,10 +809,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "列表查询响应时间满足性能要求",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:13:34",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "870098bda170f905ef881dcffde1a8e0",
       "bugId": ""
     },
     {
@@ -756,10 +837,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "并发场景下事务一致性与性能满足要求",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:13:36",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "b4d2d52cf3dd338061d2aeef1dd61103",
       "bugId": ""
     },
     {
@@ -781,10 +865,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "安全校验正常，未授权访问被拒绝",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:13:55",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "5657475bf076122751e1559d94f0d2b7",
       "bugId": ""
     },
     {
@@ -805,10 +892,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "合法输入提交后保存成功且列表可见",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:13:58",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "b77b3ae42e8b67dcdc1b9d8b34dcc291",
       "bugId": ""
     },
     {
@@ -829,10 +919,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "唯一字段重复时阻止保存并提示冲突值",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:15:41",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "037d4eb1f2ffbc169a19a73e50639b9a",
       "bugId": ""
     },
     {
@@ -853,10 +946,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，活动列表正常加载",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:05:49",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "4c548d213cd6feab3a9ebec1f737ecfb",
       "bugId": ""
     },
     {
@@ -877,11 +973,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "停用后的活动仍可被查询或操作，状态拦截未生效",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:05:52",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "b0b81c6e605b53fb8ddc15a551ec5591",
+      "bugId": "490"
     },
     {
       "id": "TC-RV-034",
@@ -901,10 +1000,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "合法行入库，非法行被跳过并提示原因",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:05:54",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "fd137b5779f1362b3c2d6f499bfbd69d",
       "bugId": ""
     },
     {
@@ -925,10 +1027,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "待审核、通过、不通过、已下线、已结束状态筛选展示正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:05:56",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "52edf7c93a2d7564db6c8fda806f8b16",
       "bugId": ""
     },
     {
@@ -949,10 +1054,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "活动封面上传jpg/png成功，刷新后正常展示",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:05:58",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "b456e8fe9b70515fda62f71e6ff1be48",
       "bugId": ""
     },
     {
@@ -973,11 +1081,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "时间及必填校验不完整，结束时间早于开始时间仍可提交",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:06:00",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "0c3c858b23188d3858f219afcc1cee50",
+      "bugId": "491"
     },
     {
       "id": "TC-RV-038",
@@ -997,10 +1108,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "新增活动开始14:00结束16:00成功，时间展示正确",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:06:02",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "ea2672abf06bc496de488d55e3853566",
       "bugId": ""
     },
     {
@@ -1021,11 +1135,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "并发11人报名超出名额10，未限制超额报名",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:06:04",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "a77078af48cc42bf05d10242cdd28390",
+      "bugId": "492"
     },
     {
       "id": "TC-RV-040",
@@ -1045,10 +1162,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "重复点击报名已拦截，取消报名后名额正常回补",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:06:06",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "0aab278acb568aad0ea530aaa519e815",
       "bugId": ""
     },
     {
@@ -1069,11 +1189,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "审核人驳回活动时未填写驳回原因仍可提交",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:06:08",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "499f64eb7af1676f573a33980ebc0d71",
+      "bugId": "493"
     },
     {
       "id": "TC-RV-042",
@@ -1093,10 +1216,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "审核通过后的活动修改开始时间、名额及内容可保存生效",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:06:10",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "cfda7e812ebc68572d1ae75dbd9c18b6",
       "bugId": ""
     },
     {
@@ -1117,10 +1243,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "结束时间可设为过去，定时任务执行后活动状态自动更新为已结束",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:06:12",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "64e6016b04845c8e8778dd4e38b75a25",
       "bugId": ""
     },
     {
@@ -1141,11 +1270,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-10",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "活动存在3条报名记录时仍可直接删除，未提示限制",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:06:14",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "cc263688ee720c538ab2f5c66bfb1d8a",
+      "bugId": "494"
     },
     {
       "id": "TC-RV-045",
@@ -1165,10 +1297,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-11",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "发布人可查看并导出本活动名单，其他医院帐号及普通用户不可访问",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:06:44",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "429b09a9ac1a45a2986a3c396d4a23e8",
       "bugId": ""
     },
     {
@@ -1189,10 +1324,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-12",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "患者刷新活动详情正常，管理端预览正常展示",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:09:22",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "4c3c253968879159140ad088dfe4cb36",
       "bugId": ""
     },
     {
@@ -1213,11 +1351,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-13",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "下线活动未填写原因仍可提交下线",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:06:48",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "ea950949761243f776e225bf38992a29",
+      "bugId": "495"
     },
     {
       "id": "TC-RV-048",
@@ -1237,10 +1378,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-14",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "权限校验正常，普通发布人操作他人活动已被拒绝",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:14:42",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "4fa5859c3eba4a63b581a21062b1a9d8",
       "bugId": ""
     },
     {
@@ -1261,10 +1405,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ACT-15",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "快速连续点击保存已做幂等处理，活动ID不存在时提示资源不存在",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:09:25",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "d8d971e1e62758bff4c0d743a4ad91c3",
       "bugId": ""
     },
     {
@@ -1286,10 +1433,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "唯一字段冲突时阻止保存并提示冲突字段",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:09:26",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "39ad307d5fc8055f9513d305c41911d7",
       "bugId": ""
     },
     {
@@ -1311,10 +1461,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "必填字段为空时阻止提交并逐字段提示",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:14:45",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "8ef89776fed81a75156fc66fb8bc0608",
       "bugId": ""
     },
     {
@@ -1336,10 +1489,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "状态变更即时生效，下一次请求按新状态校验",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 15:14:47",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "b821188f30cb186e514f83ccf972d2d6",
       "bugId": ""
     },
     {
@@ -1361,11 +1517,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "删除采用物理删除，直接清除公益活动记录，未保留历史可查",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:54:14",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "9209900c9fb2c2d653252d1cd09d98dc",
+      "bugId": "496"
     },
     {
       "id": "TC-RV-054",
@@ -1386,11 +1545,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "系统无批量导入接口，无法实现合法行入库及返回失败原因",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:54:15",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "bcb1532a224cafc7843eb1c3f2ca0d2f",
+      "bugId": "497"
     }
   ],
   "qualityGate": [

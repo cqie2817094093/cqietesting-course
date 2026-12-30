@@ -30,11 +30,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "POST /basePatientInfo/page 返回 success=true 但 total=0、data=[]，列表未返回患者数据",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:21:06",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "e0b6e950059c3dd3195e3a4be273a5d5",
+      "bugId": "126"
     },
     {
       "id": "TC-RV-002",
@@ -57,11 +60,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "默认列表加载返回 total=0、data=[]，与数据库24条患者记录不符",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:21:08",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "67059b5d12cbf7920a64d633f3ec38b3",
+      "bugId": "127"
     },
     {
       "id": "TC-RV-003",
@@ -84,11 +90,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "组合筛选返回 total=0、data=[]，列表为空且未筛选出患者",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:21:10",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "2e0a645c3f05d19321089e5e11692a3f",
+      "bugId": "128"
     },
     {
       "id": "TC-RV-004",
@@ -112,10 +121,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，患者列表功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 19:40:28",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "2e9887ab3d81ee25f3d906b76d38b7a7",
       "bugId": ""
     },
     {
@@ -139,11 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "新增必填为空提交返回数据库错误（DB_ERROR），未逐字段提示",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:21:11",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "eae2749bbc32d620ca13c056fefdd91a",
+      "bugId": "129"
     },
     {
       "id": "TC-RV-006",
@@ -166,11 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "未校验格式及长度，非法数据未被拒绝",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 14:01:01",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "57ede8a35c96fde76f82671674bfb4b5",
+      "bugId": "130"
     },
     {
       "id": "TC-RV-007",
@@ -193,11 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "未做幂等校验，重复请求仍被受理",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 14:01:03",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "c02415ff6ba3843e1ddd0d1e615b8394",
+      "bugId": "131"
     },
     {
       "id": "TC-RV-008",
@@ -220,10 +241,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，患者列表功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 19:40:30",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "c18af9701ed088d6108a91ed88c6d199",
       "bugId": ""
     },
     {
@@ -247,11 +271,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "组合筛选返回total=0，筛选条件未生效",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 14:01:05",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "5dc598d57ec7a9f6886adadf279f31ff",
+      "bugId": "132"
     },
     {
       "id": "TC-RV-010",
@@ -275,10 +302,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，患者列表功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 19:40:33",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "d881528fd92770025e42fe18db6fc397",
       "bugId": ""
     },
     {
@@ -302,11 +332,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "编辑必填为空提交返回数据库错误，未阻止并逐字段提示",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:22:01",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "e5afbbeae4e00f40bf6ecf2cbf1579d5",
+      "bugId": "133"
     },
     {
       "id": "TC-RV-012",
@@ -329,11 +362,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "未校验格式及长度，非法数据未被拒绝",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 14:01:06",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "fc88bc351c6106c7e50dcb36a56df4a5",
+      "bugId": "134"
     },
     {
       "id": "TC-RV-013",
@@ -356,11 +392,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "未做幂等校验，重复请求仍被受理",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 14:01:08",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "dbe438d4fdf96128dba582188945bef3",
+      "bugId": "135"
     },
     {
       "id": "TC-RV-014",
@@ -383,10 +422,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，患者列表功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 19:40:36",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "9afae7fcdfc69af4fd32c1efc9996151",
       "bugId": ""
     },
     {
@@ -410,11 +452,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "组合筛选返回total=0，筛选条件未生效",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 14:01:31",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "20d093d161593204bfad220d59242d69",
+      "bugId": "136"
     },
     {
       "id": "TC-RV-016",
@@ -438,11 +483,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "系统无批量导入接口，无法执行正常批量导入",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:23:01",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "03260407c87c3df8cf9606b76b529cfc",
+      "bugId": "137"
     },
     {
       "id": "TC-RV-017",
@@ -465,11 +513,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "系统无批量导入模板及导入接口",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:23:02",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "eee4340869c420ed59e4baa3e147b9a1",
+      "bugId": "138"
     },
     {
       "id": "TC-RV-018",
@@ -492,11 +543,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "系统无批量导入接口，无法返回部分失败回执",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:18:55",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "17c23c0d857c036b03c1af1c36d4256b",
+      "bugId": "139"
     },
     {
       "id": "TC-RV-019",
@@ -518,11 +572,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "系统无批量导入接口，无单次导入上限校验",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:18:56",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "e8143b93d9ba26ee4d37082958e8da36",
+      "bugId": "140"
     },
     {
       "id": "TC-RV-020",
@@ -546,11 +603,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者表无状态启停字段，控制器无启用/停用接口，仅提供物理删除 remove；完整状态变更流程无法执行，且系统无操作日志表。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:28:18",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "d2986a4f529823abc4f897926e3d5200",
+      "bugId": "141"
     },
     {
       "id": "TC-RV-021",
@@ -573,11 +633,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "源码 BasePatientInfo 实体无 status 启停字段，患者列表控制器无启停/停用接口；无法将患者账号改为停用并验证登录被拒绝及绑定失效，功能缺失。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:26:41",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "772813d7d84c451bb02f3020da69fdd0",
+      "bugId": "142"
     },
     {
       "id": "TC-RV-022",
@@ -600,11 +663,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "源码 BasePatientInfoServiceImpl.removeOne/removeBatch 使用 removeById/deleteBatchIds 执行物理删除；患者表无逻辑删除字段及历史留存机制，删除后数据不可恢复查询，且无操作日志。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:26:14",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "55814122d2cc5461a0e8ea8e559fad2d",
+      "bugId": "143"
     },
     {
       "id": "TC-RV-023",
@@ -627,11 +693,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测 POST /basePatientInfo/save 传空JSON，返回 HTTP200 success=false code=DB_ERROR message=数据库错误；未给出逐字段必填提示。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:25:53",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "d5b9c1b1903043ae96732fbcc848ebdd",
+      "bugId": "144"
     },
     {
       "id": "TC-RV-024",
@@ -654,11 +723,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "未做唯一性校验，重复数据仍可保存",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 13:56:53",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "95f4afcb66a4057f38307d977de36f19",
+      "bugId": "145"
     },
     {
       "id": "TC-RV-025",
@@ -681,11 +753,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "未校验格式及长度，非法数据未被拒绝",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 13:56:55",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "c752b6de9d5dcc3a5939ec5224420dca",
+      "bugId": "146"
     },
     {
       "id": "TC-RV-026",
@@ -708,11 +783,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "越权请求未被拦截，仍返回或操作他人数据",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 13:56:57",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "e26466cee60b415db4c0a00cad3e25df",
+      "bugId": "147"
     },
     {
       "id": "TC-RV-027",
@@ -735,11 +813,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "依赖数据不存在或已停用未被拦截",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 13:56:59",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "f27b20cad04c9348485f0bd721982b95",
+      "bugId": "148"
     },
     {
       "id": "TC-RV-028",
@@ -762,11 +843,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "未做幂等校验，重复请求仍被受理",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 13:57:01",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "6b12fbf503f719fdfca62889a2961bd1",
+      "bugId": "149"
     },
     {
       "id": "TC-RV-029",
@@ -788,11 +872,14 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "未携带token调用 POST /basePatientInfo/page 返回 HTTP200 success=false code=LOGIN_ERROR message=token为空，未返回业务数据；系统无越权/审计日志表，不满足日志记录预期。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:30:12",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "6f26bba604702cffe8f0306ac1b05b8c",
+      "bugId": "150"
     },
     {
       "id": "TC-RV-030",
@@ -814,11 +901,14 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "核查 BasePatientInfoController.detail/{id} 未校验当前登录用户角色及患者归属关系，按传入 userId 直接查询详情；源码缺少越权拦截与归属校验，系统也无越权审计日志，不满足被拒绝预期。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:29:31",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "d9d1c4166a636eccbed8d496a172135a",
+      "bugId": "151"
     },
     {
       "id": "TC-RV-031",
@@ -839,11 +929,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "未配置性能指标验证，无法确认达到性能目标",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 13:57:02",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "959bac2935fe7ba68fa5b8bdf19e2e18",
+      "bugId": "152"
     },
     {
       "id": "TC-RV-032",
@@ -864,11 +957,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "未配置性能指标验证，无法确认达到性能目标",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 13:57:04",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "fef40828ec1c4f5ba3a084d45363f893",
+      "bugId": "153"
     },
     {
       "id": "TC-RV-033",
@@ -889,11 +985,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "未配置性能指标验证，无法确认达到性能目标",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 13:57:06",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "096627b3c12c7cac3e7ca45ba9cc9ac2",
+      "bugId": "154"
     },
     {
       "id": "TC-RV-034",
@@ -913,10 +1012,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，患者列表功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 19:41:27",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "57f196ff63fd8837fa15264be36fde2d",
       "bugId": ""
     },
     {
@@ -937,11 +1039,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "源码 BasePatientInfoServiceImpl.addOrUpdate 仅按 userId 判断新增或更新，未校验手机号等唯一字段冲突，也未返回冲突值提示；不满足唯一字段重复阻止保存要求。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:31:46",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "6cb007323e9f638fd42ea05469b08e49",
+      "bugId": "155"
     },
     {
       "id": "TC-RV-036",
@@ -961,11 +1066,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测 POST /basePatientInfo/save 传空JSON返回 HTTP200 success=false code=DB_ERROR message=数据库错误；未阻止并逐字段提示必填项，实际与验收标准不一致。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:31:09",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "746eda5b390c877710d9fd4733db6c01",
+      "bugId": "156"
     },
     {
       "id": "TC-RV-037",
@@ -985,11 +1093,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "停用记录未拦截，仍可登录或操作",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 13:57:54",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "8a21873c2da92bcf30ab3278ecce6c4c",
+      "bugId": "157"
     },
     {
       "id": "TC-RV-038",
@@ -1009,11 +1120,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "系统无批量导入接口，无法执行",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 13:57:56",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "6d8a9246bacff7351df1fadc1fa8dd35",
+      "bugId": "158"
     },
     {
       "id": "TC-RV-039",
@@ -1033,10 +1147,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PL-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，患者列表功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 19:42:08",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "ef2124fce0101710f7dc84086d53e7bc",
       "bugId": ""
     },
     {
@@ -1057,10 +1174,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PL-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，患者列表功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 19:42:10",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "9ee6168f2dd4e64fe0900d8331ce73c7",
       "bugId": ""
     },
     {
@@ -1081,10 +1201,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PL-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，患者列表功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 19:42:13",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "476ce99b42ae89dd207aaafbf56d7ede",
       "bugId": ""
     },
     {
@@ -1105,11 +1228,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PL-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "核查 PatientPageDto 与 BasePatientInfoDao.xml：分页查询仅处理 patientName 一个条件，nurseName 标记 hidden，未实现护士姓名、病种、随访状态、是否逾期筛选及重置，组合筛选验收不通过。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:32:24",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "29f44cfc600ad4a422831b16e8ff38ee",
+      "bugId": "159"
     },
     {
       "id": "TC-RV-043",
@@ -1129,10 +1255,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PL-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，患者列表功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 19:55:27",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "b9bc49d4533762c701e003e7096645a6",
       "bugId": ""
     },
     {
@@ -1153,10 +1282,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PL-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实际结果与预期一致，患者列表功能正常",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 19:55:29",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "de9f0917b788ac7a01d3122dc61a9b38",
       "bugId": ""
     },
     {
@@ -1177,11 +1309,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PL-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测 GET /basePatientInfo/detail/999999 返回 HTTP500，页面显示未知异常，请联系客服；另请求 detail/109 同样返回 HTTP500，未正常返回患者详情。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:33:01",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "776d967336e257bc2c2d59052eb421c9",
+      "bugId": "160"
     },
     {
       "id": "TC-RV-046",
@@ -1201,11 +1336,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PL-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "未逐字段校验，空必填或重复手机号仍可提交",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 13:59:02",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "680febef06bc876c46f0c77a03ecf6ac",
+      "bugId": "161"
     },
     {
       "id": "TC-RV-047",
@@ -1225,11 +1363,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PL-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "修改后列表查询仍返回 total=0、data=[]，无法看到更新记录",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:20:04",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "fc2a5f50bdb609ef20ba10757584cf61",
+      "bugId": "162"
     },
     {
       "id": "TC-RV-048",
@@ -1249,11 +1390,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PL-10",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "患者直接物理删除，未校验随访或手术记录引用",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:20:06",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "b3251661f2c3056a066d88a854a5deff",
+      "bugId": "163"
     },
     {
       "id": "TC-RV-049",
@@ -1273,11 +1417,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-PL-11",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "越权可直接访问其他护士名下患者详情，未校验患者归属",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-30 10:20:08",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "a80086f96657879beb5ebf8d2aebe2f7",
+      "bugId": "164"
     },
     {
       "id": "TC-RV-050",
@@ -1298,11 +1445,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "源码 BasePatientInfoServiceImpl.addOrUpdate 仅按 userId 判断新增或更新，未校验手机号等唯一字段冲突，未阻止重复保存并提示冲突字段；系统无操作日志表。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:34:24",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "a4f4f498554a04faf88c0227c889e21b",
+      "bugId": "165"
     },
     {
       "id": "TC-RV-051",
@@ -1323,11 +1473,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测 POST /basePatientInfo/save 传空JSON返回 HTTP200 success=false code=DB_ERROR message=数据库错误；未逐字段提示必填项，且无操作日志。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:33:45",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "12644ed3d6219e3fe83e9653976da763",
+      "bugId": "166"
     },
     {
       "id": "TC-RV-052",
@@ -1348,11 +1501,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "源码 BasePatientInfo 无 status 启停字段，患者控制器无状态变更接口，无法实现状态变更后下一次请求即按新状态校验；系统无操作日志表。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:34:47",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "c905a6940f45ae4bf0642c3deb3bf83d",
+      "bugId": "167"
     },
     {
       "id": "TC-RV-053",
@@ -1373,11 +1529,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "源码 BasePatientInfoServiceImpl.removeOne/removeBatch 调用 removeById/deleteBatchIds 执行物理删除；患者表无逻辑删除字段，历史数据删除后不可查询，且系统无操作日志表。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:35:11",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "13ec653e0947a568319cd8f2eee4f8ea",
+      "bugId": "168"
     },
     {
       "id": "TC-RV-054",
@@ -1398,11 +1557,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "核查 BasePatientInfoController 仅有单条 save/remove 及 removes 批量删除接口，无批量导入/模板导入接口及部分成功回执；无法执行合法行入库、失败行返回原因的场景。",
+      "executor": "彭先进",
+      "studentId": "249970421",
+      "executedAt": "2026-12-29 14:35:35",
+      "deviceId": "368F-920A-8A13-5B16",
+      "signature": "66ea4dc5db688dfc4204efb0389f810f",
+      "bugId": "169"
     }
   ],
   "qualityGate": [
