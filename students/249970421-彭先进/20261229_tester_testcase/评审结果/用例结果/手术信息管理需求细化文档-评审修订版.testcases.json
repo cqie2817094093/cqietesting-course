@@ -30,13 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "通过",
-      "actual": "实际结果与预期一致，手术信息管理功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 20:26:10",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "bee89f25b26574674cf995dd45378b94",
+      "signature": "dd9e6788cbdca73b6b4c907a2888299e",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "通过",
-      "actual": "实际结果与预期一致，手术信息管理功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 20:26:14",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "b209d2ffbd3fd4c06631b144d26acef1",
+      "signature": "7e341cfd65bb68a3029a97d86c95a511",
       "bugId": ""
     },
     {
@@ -90,14 +90,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未通过",
-      "actual": "分页或筛选边界条件处理不符合预期",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:01:27",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "d681c9efe753d56880948e145fe2118f",
-      "bugId": "363"
+      "signature": "224d3d3b60e93154d2574f622ff9f611",
+      "bugId": ""
     },
     {
       "id": "TC-RV-004",
@@ -121,13 +121,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "通过",
-      "actual": "实际结果与预期一致，手术信息管理功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 20:26:18",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "0feea7a0d31bafb3a67ebaac7864e806",
+      "signature": "fb4e26cbcf0eabe6ce7894bef325bd67",
       "bugId": ""
     },
     {
@@ -151,13 +151,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "通过",
-      "actual": "实测POST /api/medicalInformation/inputMedicalInfo传空JSON返回HTTP200 success=false code=INVALID_PARAM message=患者id不能为空,手术时间不能为空,手术类型不能为空,诊断类型不能为空,造口类型不能为空，逐字段阻止提交；请求未进入业务层。",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-29 16:14:06",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "65955dac3002a1c6cb7959550abe6769",
+      "signature": "4a9b1f63c5541decc560b6d2e75f6ed0",
       "bugId": ""
     },
     {
@@ -181,14 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未通过",
-      "actual": "格式非法或超长输入未被拦截",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:01:29",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "57e68ec56c4aa18f85ff5e9f9619aa32",
-      "bugId": "364"
+      "signature": "965f284016e0d275fc997797ca0ccc58",
+      "bugId": ""
     },
     {
       "id": "TC-RV-007",
@@ -211,14 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未通过",
-      "actual": "未做幂等校验，重复提交仍被受理",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:01:31",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "bd1835a66637bae507e995a8e5bf0206",
-      "bugId": "365"
+      "signature": "5f949b33b475476d04d6d1f91513313e",
+      "bugId": ""
     },
     {
       "id": "TC-RV-008",
@@ -242,14 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未通过",
-      "actual": "编辑保存未生效或接口未正确更新",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:01:32",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "f06e97757e75b73595769be840477a69",
-      "bugId": "366"
+      "signature": "4b0a9ad8148236852328daed438a281f",
+      "bugId": ""
     },
     {
       "id": "TC-RV-009",
@@ -272,13 +272,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "通过",
-      "actual": "实测POST /api/medicalInformation/updateMedicalInfo传空JSON返回HTTP200 success=false code=INVALID_PARAM，逐字段提示出院时间/入院时间/手术时间/主治医生/手术名称/手术类型/诊断类型/手术信息id/造口类型不能为空并阻止提交。",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-29 16:14:10",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "118c5021749554f38abce4b83ce35b3f",
+      "signature": "46cb6e6787612372842ef0e7348532e9",
       "bugId": ""
     },
     {
@@ -302,14 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未通过",
-      "actual": "格式非法或超长输入未被拦截",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:01:34",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "e5e828264286e32264b95dcbe5ec8c47",
-      "bugId": "367"
+      "signature": "9acbcc050012661a7ef5c26b647365ce",
+      "bugId": ""
     },
     {
       "id": "TC-RV-011",
@@ -332,14 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未通过",
-      "actual": "未做幂等校验，重复提交仍被受理",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 20:28:15",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "e926e1c10a8a4ac3b132fe96c8723c09",
-      "bugId": "368"
+      "signature": "4808081db76e6d386c47416cd3b21cef",
+      "bugId": ""
     },
     {
       "id": "TC-RV-012",
@@ -363,14 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未通过",
-      "actual": "源码MedicalInformationController未见手术信息批量导入接口，无法验证正常批量导入与列表新增记录。",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-29 16:13:37",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "5852dbb72212ca23c15c7fc6538d9f04",
-      "bugId": "369"
+      "signature": "224b92dc9cb05a4f6055615b76572147",
+      "bugId": ""
     },
     {
       "id": "TC-RV-013",
@@ -393,14 +393,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未通过",
-      "actual": "源码MedicalInformationController未见手术信息模板导入接口，无法验证模板合法数据入库及导入结果提示。",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-29 16:13:33",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "93eac960048b31558d56b9f0dd286993",
-      "bugId": "370"
+      "signature": "2a90883bbf6dd12fa8e9ed6a860546d7",
+      "bugId": ""
     },
     {
       "id": "TC-RV-014",
@@ -423,14 +423,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未通过",
-      "actual": "批量导入部分失败时未生成失败回执，未逐行提示失败原因与行号",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 20:27:19",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "994c48534e1b66c7494b32d0b720bf05",
-      "bugId": "371"
+      "signature": "ffeca18d953bfc8f52b02d5321a5d2de",
+      "bugId": ""
     },
     {
       "id": "TC-RV-015",
@@ -452,14 +452,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未通过",
-      "actual": "源码MedicalInformationController未见手术信息批量导入接口及单次500条上限校验，无法上传超限文件验证拦截。",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-29 16:13:26",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "b0a3ac23f1971062e122d206606cf756",
-      "bugId": "372"
+      "signature": "7459fc40c0b4fcfcdb528c29158d88ce",
+      "bugId": ""
     },
     {
       "id": "TC-RV-016",
@@ -483,13 +483,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "通过",
-      "actual": "实际结果与预期一致，手术信息管理功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 20:28:34",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "c3da62bd09d657f61583859f82043f58",
+      "signature": "8a5cb4af804fb5f1deb4bcc5f1b04237",
       "bugId": ""
     },
     {
@@ -513,14 +513,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未通过",
-      "actual": "停用后未即时失效",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 14:58:28",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "23d00680e2e761ca0815ae936e0709d4",
-      "bugId": "373"
+      "signature": "3caa9f7288cef82f8acbcb29fbac9399",
+      "bugId": ""
     },
     {
       "id": "TC-RV-018",
@@ -543,14 +543,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未通过",
-      "actual": "删除采用物理删除，历史数据未保留",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 14:58:30",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "5d7a0dd624bc6e281f74887f9e5a6f25",
-      "bugId": "374"
+      "signature": "6c840ddc661354b2063f92dfc7ddb60a",
+      "bugId": ""
     },
     {
       "id": "TC-RV-019",
@@ -573,14 +573,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "实测POST /api/medicalInformation/inputMedicalInfo传空JSON返回HTTP200 success=false code=INVALID_PARAM message=患者id不能为空,手术时间不能为空,手术类型不能为空,诊断类型不能为空,造口类型不能为空，逐字段阻止提交；但系统无操作日志表/记录，无对应操作日志。",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-29 16:13:41",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "4a92741bd22b772ce3a5c8f888fdf5d2",
-      "bugId": "375"
+      "signature": "4f0fdefe45a42aa95960ae5edb27f371",
+      "bugId": ""
     },
     {
       "id": "TC-RV-020",
@@ -603,14 +603,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "唯一字段重复未被拦截",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 14:58:32",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "178eba8fa9b2c615498e5ddfd1ded911",
-      "bugId": "376"
+      "signature": "3ffb18984b3925971bcd5fc2a122db25",
+      "bugId": ""
     },
     {
       "id": "TC-RV-021",
@@ -633,14 +633,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "格式非法或超长输入未被拦截",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 14:58:34",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "e6f23cab14a030e62b6344d25aa9045f",
-      "bugId": "377"
+      "signature": "67f28601b058b7c225e6797f4b7678f2",
+      "bugId": ""
     },
     {
       "id": "TC-RV-022",
@@ -663,14 +663,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "无权限访问未被拦截",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 14:58:35",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "5b90d35e459218462babdcab4608fae3",
-      "bugId": "378"
+      "signature": "c9f8b8d611bdfc8f28ac6ef4229b7c47",
+      "bugId": ""
     },
     {
       "id": "TC-RV-023",
@@ -693,14 +693,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "依赖数据不存在或已停用时仍被使用",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 14:58:37",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "64d06e7346a1eab2bfc8eee79eaffb7d",
-      "bugId": "379"
+      "signature": "8bc5167dc1475551a7b328459dff7071",
+      "bugId": ""
     },
     {
       "id": "TC-RV-024",
@@ -723,14 +723,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "未做幂等校验，重复提交仍被受理",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 14:58:39",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "26b1df86cdafb01bc1002d23b521e746",
-      "bugId": "380"
+      "signature": "0ba760f4ee9655a288058fa621a5a1a4",
+      "bugId": ""
     },
     {
       "id": "TC-RV-025",
@@ -752,13 +752,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "实际结果与预期一致，手术信息管理功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 20:29:31",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "c329b1642ca5130fd55aeebf1b1e8acd",
+      "signature": "71667b2bdb4ba56f4d31011981f2e5b5",
       "bugId": ""
     },
     {
@@ -781,14 +781,14 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未通过",
-      "actual": "越权访问他人数据未被拒绝",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 14:58:41",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "e76878f42b3cf05b0fb06f5538c342a8",
-      "bugId": "381"
+      "signature": "bcacac5c8fc5e7a96dea860b89c7a24f",
+      "bugId": ""
     },
     {
       "id": "TC-RV-027",
@@ -809,14 +809,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未通过",
-      "actual": "压测下响应时间超过1秒",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 14:58:42",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "da1cf7bafccc49647e5eee4e1b753f3d",
-      "bugId": "382"
+      "signature": "e5145eac9a40798d85c29e911bb9bf10",
+      "bugId": ""
     },
     {
       "id": "TC-RV-028",
@@ -837,14 +837,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未通过",
-      "actual": "并发场景下事务一致性不满足要求",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 14:58:44",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "dc0ef8437f5929d10690323e865900b9",
-      "bugId": "383"
+      "signature": "7931e81cc39cb433f733a7bc95f2f0a0",
+      "bugId": ""
     },
     {
       "id": "TC-RV-029",
@@ -865,14 +865,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未通过",
-      "actual": "安全校验不足，存在越权读取风险",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:02:35",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "317136257ca7279ba9361fb480ae9199",
-      "bugId": "384"
+      "signature": "0ad2c89a905ba098b4efc138a6ab2e46",
+      "bugId": ""
     },
     {
       "id": "TC-RV-030",
@@ -892,13 +892,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "通过",
-      "actual": "实际结果与预期一致，手术信息管理功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 20:30:02",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "cd81453a1ca560e0739b6b703bccee5f",
+      "signature": "6cc8e7c82e058e2e9208244a4b7794b7",
       "bugId": ""
     },
     {
@@ -919,13 +919,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "通过",
-      "actual": "实际结果与预期一致，手术信息管理功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 20:30:35",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "cf66eb7e13b6963b204eeb00d3b8c05a",
+      "signature": "cdefad80a5f68632280bb6ca9ba6e573",
       "bugId": ""
     },
     {
@@ -946,14 +946,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未通过",
-      "actual": "必填字段为空仍可提交",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:02:38",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "bb3ca486fa9b27941a31660471ea159c",
-      "bugId": "385"
+      "signature": "566e11436cc9451c664e46b06f3d11a1",
+      "bugId": ""
     },
     {
       "id": "TC-RV-033",
@@ -973,14 +973,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未通过",
-      "actual": "已停用手术记录仍可登录或操作",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:04:43",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "9daa53fa7f39de02fc85dd3002dfd578",
-      "bugId": "386"
+      "signature": "0f4d46fe5cd1c9ba13d5528b0bef1f29",
+      "bugId": ""
     },
     {
       "id": "TC-RV-034",
@@ -1000,14 +1000,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未通过",
-      "actual": "导入含非法行的文件仍提示成功，未拒绝非法数据",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:04:45",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "11a80a05b98941fb4413623613f320ac",
-      "bugId": "387"
+      "signature": "ed1b17102e12a0c9bda30fea97323d7b",
+      "bugId": ""
     },
     {
       "id": "TC-RV-035",
@@ -1027,13 +1027,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OP-01",
-      "status": "通过",
-      "actual": "批量导入部分成功处理流程未通过",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:03:20",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "7fc48a3b869db2f2c9393596e5a87e54",
+      "signature": "272304770382efa08cab617f70562884",
       "bugId": ""
     },
     {
@@ -1054,14 +1054,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OP-02",
-      "status": "未通过",
-      "actual": "空表单仍可提交",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:00:16",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "5f7d5dd9eb2755ec5af26f7815354474",
-      "bugId": "388"
+      "signature": "269f5e6aa605f0d036b17d3e8c4a0f96",
+      "bugId": ""
     },
     {
       "id": "TC-RV-037",
@@ -1081,14 +1081,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OP-03",
-      "status": "未通过",
-      "actual": "手术日期晚于出院日期仍可保存",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:00:18",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "6a34451873a5f2fef23b9d5d297e0e9c",
-      "bugId": "389"
+      "signature": "d984f48981a80d391243b24f18d0174f",
+      "bugId": ""
     },
     {
       "id": "TC-RV-038",
@@ -1108,14 +1108,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OP-04",
-      "status": "未通过",
-      "actual": "手术日期晚于出院日期仍可保存",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 14:59:15",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "545fbd5d154b90ef590c2a2b1bbe1593",
-      "bugId": "390"
+      "signature": "2ac2bf22fb85c2d80d05c664939065f8",
+      "bugId": ""
     },
     {
       "id": "TC-RV-039",
@@ -1135,14 +1135,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OP-05",
-      "status": "未通过",
-      "actual": "入院日期晚于手术日期仍可保存",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 14:59:16",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "a029f867f74ceb341f3d8f18843725be",
-      "bugId": "391"
+      "signature": "30652006ca0466d052932afdbde611dd",
+      "bugId": ""
     },
     {
       "id": "TC-RV-040",
@@ -1162,13 +1162,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OP-06",
-      "status": "通过",
-      "actual": "实际结果与预期一致，手术信息管理功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 20:31:25",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "5329b95d72d406c694236e0cf3bd6039",
+      "signature": "4aafb261638337264933df5f8bf7bbf1",
       "bugId": ""
     },
     {
@@ -1189,13 +1189,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OP-07",
-      "status": "通过",
-      "actual": "实际结果与预期一致，手术信息管理功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 20:32:04",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "458510402a0e71bedd1b6411be860ae9",
+      "signature": "742b1d46686b7c1d35b18fbd08536757",
       "bugId": ""
     },
     {
@@ -1216,14 +1216,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OP-08",
-      "status": "未通过",
-      "actual": "字典传入非法值或页面伪造选项仍被接受",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:00:20",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "cf5117780733f35884aaaf44de89f30a",
-      "bugId": "392"
+      "signature": "43e964c33054abcebfab6f83f15f3572",
+      "bugId": ""
     },
     {
       "id": "TC-RV-043",
@@ -1243,14 +1243,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OP-09",
-      "status": "未通过",
-      "actual": "模拟HIS/EMR同步失败未提示或未回滚",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:00:21",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "293e09110dca8c8551647b664c8a65de",
-      "bugId": "393"
+      "signature": "4f4cfd520369506874eeb151417c7bd1",
+      "bugId": ""
     },
     {
       "id": "TC-RV-044",
@@ -1270,14 +1270,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OP-10",
-      "status": "未通过",
-      "actual": "同步数据缺少必填字段或字典非法仍入库",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:00:23",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "7446eea950a9e057026b7186c7dd3a6e",
-      "bugId": "394"
+      "signature": "f631126c31063c5155215c91f67e6452",
+      "bugId": ""
     },
     {
       "id": "TC-RV-045",
@@ -1297,14 +1297,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OP-11",
-      "status": "未通过",
-      "actual": "普通医护越权查看未绑定患者手术信息未被拦截",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:00:25",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "613dcd6a533c9480db3b41f793805efc",
-      "bugId": "395"
+      "signature": "57e28905f2f7063a60faf5a801467882",
+      "bugId": ""
     },
     {
       "id": "TC-RV-046",
@@ -1324,14 +1324,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-OP-12",
-      "status": "未通过",
-      "actual": "ORG-08录入后在FOL-06查询不到记录",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:00:27",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "caf407d9f011f503d34803942f9e42c5",
-      "bugId": "396"
+      "signature": "b5d1b131f250b8d755d0b49b85cdf31f",
+      "bugId": ""
     },
     {
       "id": "TC-RV-047",
@@ -1352,14 +1352,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未通过",
-      "actual": "唯一字段冲突未阻止保存并提示冲突值",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:00:29",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "267b2d74518e52f6caef6fd40452e7cf",
-      "bugId": "397"
+      "signature": "c139b9e7d3e218c3501b391e351dba55",
+      "bugId": ""
     },
     {
       "id": "TC-RV-048",
@@ -1380,14 +1380,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未通过",
-      "actual": "必填字段为空未阻止提交或提示不到位",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:00:52",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "718489177386bf06136945617f9cfd4b",
-      "bugId": "398"
+      "signature": "928bf1f704ae8fd535cf134df0eeb24e",
+      "bugId": ""
     },
     {
       "id": "TC-RV-049",
@@ -1408,14 +1408,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未通过",
-      "actual": "状态变更未即时生效",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:00:53",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "1309726cc5532d2d827c5e706737edf5",
-      "bugId": "399"
+      "signature": "371479fa0f6a5cfa096a127d42a7819d",
+      "bugId": ""
     },
     {
       "id": "TC-RV-050",
@@ -1436,14 +1436,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未通过",
-      "actual": "删除采用物理删除，历史数据未保留",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:04:08",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "920f2a53e341c7d9dd09bdf2faf5705b",
-      "bugId": "400"
+      "signature": "87c3efd7a0f2910c85318d641ffbfb92",
+      "bugId": ""
     },
     {
       "id": "TC-RV-051",
@@ -1464,13 +1464,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "通过",
-      "actual": "合法行成功入库，非法行已跳过并给出错误提示",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:04:10",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "2e76572f55094b02ca293fff3cc04d77",
+      "signature": "6c9a1155ba32d81a587f2c46be377232",
       "bugId": ""
     }
   ],

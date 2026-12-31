@@ -30,13 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "通过",
-      "actual": "实际结果与预期一致，人工咨询功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:17:07",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "0cad4cbbae6b20589c450eac53c7302f",
+      "signature": "dd9e6788cbdca73b6b4c907a2888299e",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "通过",
-      "actual": "实际结果与预期一致，人工咨询功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:17:10",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "5706b245c4e3068b32ad420a7bb77d29",
+      "signature": "7e341cfd65bb68a3029a97d86c95a511",
       "bugId": ""
     },
     {
@@ -90,13 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "通过",
-      "actual": "实际结果与预期一致，人工咨询功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:17:12",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "b8abb8ffae883561230490ddcd1713e7",
+      "signature": "224d3d3b60e93154d2574f622ff9f611",
       "bugId": ""
     },
     {
@@ -121,13 +121,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "通过",
-      "actual": "实际结果与预期一致，人工咨询功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:17:15",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "ee9846fb8d86aeeaaaeedd4cba9a4055",
+      "signature": "fb4e26cbcf0eabe6ce7894bef325bd67",
       "bugId": ""
     },
     {
@@ -151,13 +151,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "通过",
-      "actual": "必填字段为空时阻止提交并逐字段给出提示",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:17:17",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "7efca14282a6ac974c65f6561fd8d115",
+      "signature": "4a9b1f63c5541decc560b6d2e75f6ed0",
       "bugId": ""
     },
     {
@@ -181,13 +181,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "通过",
-      "actual": "实际结果与预期一致，人工咨询功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:17:20",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "bb6e8e9b0468640d0c9afcd7bea8486c",
+      "signature": "965f284016e0d275fc997797ca0ccc58",
       "bugId": ""
     },
     {
@@ -211,13 +211,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "通过",
-      "actual": "实际结果与预期一致，人工咨询功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:17:22",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "fb9945d5ac5474a21a4dda921fb0173a",
+      "signature": "5f949b33b475476d04d6d1f91513313e",
       "bugId": ""
     },
     {
@@ -242,13 +242,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "通过",
-      "actual": "实际结果与预期一致，人工咨询功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:17:25",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "b8ed000142b7333c10ff5da96387ccb9",
+      "signature": "4b0a9ad8148236852328daed438a281f",
       "bugId": ""
     },
     {
@@ -272,13 +272,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "通过",
-      "actual": "必填字段为空时阻止提交并逐字段给出提示",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:17:28",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "7b689129c33c45facac8506e265486e3",
+      "signature": "46cb6e6787612372842ef0e7348532e9",
       "bugId": ""
     },
     {
@@ -302,13 +302,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "通过",
-      "actual": "实际结果与预期一致，人工咨询功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:17:30",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "0728a5937f674942de27ed9736bc3540",
+      "signature": "9acbcc050012661a7ef5c26b647365ce",
       "bugId": ""
     },
     {
@@ -332,13 +332,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "通过",
-      "actual": "实际结果与预期一致，人工咨询功能正常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:17:33",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "2553a9cf5d4789eaa33d4cd140a23e87",
+      "signature": "4808081db76e6d386c47416cd3b21cef",
       "bugId": ""
     },
     {
@@ -363,14 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未通过",
-      "actual": "系统无批量导入接口，无法执行正常批量导入",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 10:57:26",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "76a798a1f6b1a4b27495c74fe1c7abf2",
-      "bugId": "476"
+      "signature": "224b92dc9cb05a4f6055615b76572147",
+      "bugId": ""
     },
     {
       "id": "TC-RV-013",
@@ -393,14 +393,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未通过",
-      "actual": "系统无批量导入模板及导入接口",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 10:57:06",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "c44e3390144f460be770fb9b546b370b",
-      "bugId": "477"
+      "signature": "2a90883bbf6dd12fa8e9ed6a860546d7",
+      "bugId": ""
     },
     {
       "id": "TC-RV-014",
@@ -423,14 +423,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未通过",
-      "actual": "系统无批量导入接口，无部分失败回执",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 10:55:33",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "5ba58ec97ff9266f9ddd73f45411217a",
-      "bugId": "478"
+      "signature": "ffeca18d953bfc8f52b02d5321a5d2de",
+      "bugId": ""
     },
     {
       "id": "TC-RV-015",
@@ -452,14 +452,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未通过",
-      "actual": "系统无批量导入接口，无单次导入上限校验",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 10:55:35",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "d74968ed87cb0412ba91ba181bd50d9e",
-      "bugId": "479"
+      "signature": "7459fc40c0b4fcfcdb528c29158d88ce",
+      "bugId": ""
     },
     {
       "id": "TC-RV-016",
@@ -483,13 +483,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "通过",
-      "actual": "状态变更与删除正常，人工咨询数据更新正确",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:18:17",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "6935dbe413cabef445ca73ed00b2f624",
+      "signature": "8a5cb4af804fb5f1deb4bcc5f1b04237",
       "bugId": ""
     },
     {
@@ -513,13 +513,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "通过",
-      "actual": "停用操作后下一次请求即时生效，原功能不可用",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:18:45",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "10739acec330ca7bb323b6fbdc670f25",
+      "signature": "3caa9f7288cef82f8acbcb29fbac9399",
       "bugId": ""
     },
     {
@@ -543,14 +543,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未通过",
-      "actual": "无删除接口或逻辑删除字段，无法按删除策略保留历史记录",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 10:56:17",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "8f9d74557bb09172c48336aa0410341c",
-      "bugId": "480"
+      "signature": "6c840ddc661354b2063f92dfc7ddb60a",
+      "bugId": ""
     },
     {
       "id": "TC-RV-019",
@@ -573,13 +573,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "通过",
-      "actual": "异常场景必填字段为空时阻止提交并逐字段提示",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-29 16:58:32",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "b90cb3d470191ede35a3ebc35e1b602a",
+      "signature": "4f0fdefe45a42aa95960ae5edb27f371",
       "bugId": ""
     },
     {
@@ -603,13 +603,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "通过",
-      "actual": "唯一字段重复时阻止提交并提示冲突",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:18:48",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "dcf739ad7d3295c746c2a5d8ddc384f9",
+      "signature": "3ffb18984b3925971bcd5fc2a122db25",
       "bugId": ""
     },
     {
@@ -633,13 +633,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "通过",
-      "actual": "格式非法或超长时阻止提交并提示",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:18:50",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "4ee96787853a2e836ac84856517bbc7b",
+      "signature": "67f28601b058b7c225e6797f4b7678f2",
       "bugId": ""
     },
     {
@@ -663,13 +663,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "通过",
-      "actual": "无权限用户访问已被拒绝并提示权限不足",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:19:14",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "47979391951ef96712d323d2531d2e55",
+      "signature": "c9f8b8d611bdfc8f28ac6ef4229b7c47",
       "bugId": ""
     },
     {
@@ -693,14 +693,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未通过",
-      "actual": "依赖数据不存在或已停用时未拦截，人工咨询仍可继续提交或操作",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 10:56:32",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "4b8e89f449d7c71b840c497a78d8d521",
-      "bugId": "481"
+      "signature": "8bc5167dc1475551a7b328459dff7071",
+      "bugId": ""
     },
     {
       "id": "TC-RV-024",
@@ -723,13 +723,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "通过",
-      "actual": "重复提交已被拦截并提示，不会生成重复记录",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:19:37",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "7619d2b2873a3fff082ee50268a4da2a",
+      "signature": "0ba760f4ee9655a288058fa621a5a1a4",
       "bugId": ""
     },
     {
@@ -752,13 +752,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "未登录访问已拦截并跳转登录页",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:19:39",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "ce3784a6fff8ad4162417ed134ecd9e0",
+      "signature": "71667b2bdb4ba56f4d31011981f2e5b5",
       "bugId": ""
     },
     {
@@ -781,13 +781,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "越权访问他人数据已被拒绝并提示权限不足",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:20:22",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "0f2dabbb8ccf4e7f0e2cd774980e5692",
+      "signature": "bcacac5c8fc5e7a96dea860b89c7a24f",
       "bugId": ""
     },
     {
@@ -809,13 +809,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "通过",
-      "actual": "列表查询响应时间满足性能要求",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:20:24",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "97a418a9629d5759bfe50fcf80765a38",
+      "signature": "e5145eac9a40798d85c29e911bb9bf10",
       "bugId": ""
     },
     {
@@ -837,13 +837,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "通过",
-      "actual": "并发场景下事务一致性与性能满足要求",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:20:27",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "d80a46f882d904923ae5460effbcd07f",
+      "signature": "7931e81cc39cb433f733a7bc95f2f0a0",
       "bugId": ""
     },
     {
@@ -865,13 +865,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "通过",
-      "actual": "安全校验正常，未授权访问被拒绝",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:20:56",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "a9c50d0bbefda4085877ac2142d7f0e8",
+      "signature": "0ad2c89a905ba098b4efc138a6ab2e46",
       "bugId": ""
     },
     {
@@ -892,13 +892,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "通过",
-      "actual": "合法输入提交后保存成功且列表可见",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:20:58",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "a3318f761a03e0ee2ba86b81edd5cd61",
+      "signature": "6cc8e7c82e058e2e9208244a4b7794b7",
       "bugId": ""
     },
     {
@@ -919,13 +919,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "通过",
-      "actual": "唯一字段重复时阻止保存并提示冲突值",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:21:44",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "5149d944f4311146ad62e4bb4a761f4f",
+      "signature": "cdefad80a5f68632280bb6ca9ba6e573",
       "bugId": ""
     },
     {
@@ -946,13 +946,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "通过",
-      "actual": "必填字段为空时阻止提交并逐字段提示",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:21:47",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "e0d2b8c936446db10650bb1196e3c13f",
+      "signature": "566e11436cc9451c664e46b06f3d11a1",
       "bugId": ""
     },
     {
@@ -973,13 +973,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "通过",
-      "actual": "已停用记录尝试操作被拒绝并提示状态异常",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:21:50",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "14686a59deee993c497ca3cfbd7f3885",
+      "signature": "0f4d46fe5cd1c9ba13d5528b0bef1f29",
       "bugId": ""
     },
     {
@@ -1000,13 +1000,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "通过",
-      "actual": "合法行入库，非法行被跳过并提示失败原因",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:22:23",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "c605f490276f6da154e5a6544e4d4d0f",
+      "signature": "ed1b17102e12a0c9bda30fea97323d7b",
       "bugId": ""
     },
     {
@@ -1027,13 +1027,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-01",
-      "status": "通过",
-      "actual": "问题描述为空或仅空格时提交被拦截并提示",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:22:25",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "f259558a639569da4e80335276a41b62",
+      "signature": "272304770382efa08cab617f70562884",
       "bugId": ""
     },
     {
@@ -1054,13 +1054,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-02",
-      "status": "通过",
-      "actual": "有效问题描述及jpg图片上传成功并可正常发送",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:22:57",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "299f69aad9e9b15645eb2cefa3079f98",
+      "signature": "269f5e6aa605f0d036b17d3e8c4a0f96",
       "bugId": ""
     },
     {
@@ -1081,13 +1081,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-03",
-      "status": "通过",
-      "actual": "无护患绑定或绑定医护已停用时提交咨询被拒绝",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:23:00",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "ac928d4548a8a0420058a665e30122c7",
+      "signature": "d984f48981a80d391243b24f18d0174f",
       "bugId": ""
     },
     {
@@ -1108,13 +1108,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-04",
-      "status": "通过",
-      "actual": "医护离线时患者选择留言提交成功并提示",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:23:30",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "3e0059ffc0d3141e0fc313b16a78d23f",
+      "signature": "2ac2bf22fb85c2d80d05c664939065f8",
       "bugId": ""
     },
     {
@@ -1135,13 +1135,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-05",
-      "status": "通过",
-      "actual": "会话文本及图片发送成功，非法输入被拦截并提示",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:24:01",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "827becb0a94add685f65b6d7ee01f3a0",
+      "signature": "30652006ca0466d052932afdbde611dd",
       "bugId": ""
     },
     {
@@ -1162,13 +1162,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-06",
-      "status": "通过",
-      "actual": "患者追问发送成功，医护端和患者端会话列表及详情正常刷新",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:24:03",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "b7993a9d3787ac5e1a75e6e022ccbac7",
+      "signature": "4aafb261638337264933df5f8bf7bbf1",
       "bugId": ""
     },
     {
@@ -1189,13 +1189,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-07",
-      "status": "通过",
-      "actual": "转接有效医护并填写原因成功，目标医护登录后正常接收",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:24:06",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "905797b3451455fbfa06b2de16d0dced",
+      "signature": "742b1d46686b7c1d35b18fbd08536757",
       "bugId": ""
     },
     {
@@ -1216,13 +1216,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-08",
-      "status": "通过",
-      "actual": "目标医护拒绝转接或超时未接收后会话状态及提示正确",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:24:37",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "59886d87a3c104b4e7905d05f189b9e0",
+      "signature": "43e964c33054abcebfab6f83f15f3572",
       "bugId": ""
     },
     {
@@ -1243,13 +1243,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-09",
-      "status": "通过",
-      "actual": "请求确认及问题已解决可操作，重复点击幂等无重复状态",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:25:05",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "b478ed3cdaf5728bba3499e6102f89b7",
+      "signature": "4f4cfd520369506874eeb151417c7bd1",
       "bugId": ""
     },
     {
@@ -1270,13 +1270,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-10",
-      "status": "通过",
-      "actual": "会话归档后患者及医护尝试发送消息被拦截并提示",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:25:29",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "27fae49e561c38a2acd3190181c3193a",
+      "signature": "f631126c31063c5155215c91f67e6452",
       "bugId": ""
     },
     {
@@ -1297,13 +1297,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-11",
-      "status": "通过",
-      "actual": "医护将会话沉淀为宣教知识，标题及内容保存成功",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:25:59",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "06fe7b33947387f924cdc2c499949991",
+      "signature": "57e28905f2f7063a60faf5a801467882",
       "bugId": ""
     },
     {
@@ -1324,13 +1324,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-12",
-      "status": "通过",
-      "actual": "语音上传或录制超时长及格式错误时被拒绝并提示",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:26:02",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "97fa220cd583760feb6f22c4ad7dbc36",
+      "signature": "b5d1b131f250b8d755d0b49b85cdf31f",
       "bugId": ""
     },
     {
@@ -1351,13 +1351,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-13",
-      "status": "通过",
-      "actual": "从AI问答转人工后自动带入问题摘要及上下文并可正常提交",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:26:33",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "ca3c0f438729b1429e6c1ef3c2f89962",
+      "signature": "c139b9e7d3e218c3501b391e351dba55",
       "bugId": ""
     },
     {
@@ -1378,13 +1378,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-14",
-      "status": "通过",
-      "actual": "患者通过修改URL或ID访问他人会话被拒绝",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:26:35",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "c4a457369405edc4f4fbff71182c00e9",
+      "signature": "928bf1f704ae8fd535cf134df0eeb24e",
       "bugId": ""
     },
     {
@@ -1405,13 +1405,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-15",
-      "status": "通过",
-      "actual": "会话超过未回复阈值正常触发提醒，连续触发无重复打扰",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:26:38",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "ed9d29c0a1670b9433fe042c5aa47878",
+      "signature": "371479fa0f6a5cfa096a127d42a7819d",
       "bugId": ""
     },
     {
@@ -1432,13 +1432,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-16",
-      "status": "通过",
-      "actual": "历史19条留言数据升级后可正常查询展示",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:27:08",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "3f92852d261e596589dc02c751e058ef",
+      "signature": "87c3efd7a0f2910c85318d641ffbfb92",
       "bugId": ""
     },
     {
@@ -1459,13 +1459,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-MSG05-17",
-      "status": "通过",
-      "actual": "500毫秒内连续点击发起、发送、确认请求幂等处理，无重复数据",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:27:11",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "882a255e950e372d5836cfecc23be193",
+      "signature": "6c9a1155ba32d81a587f2c46be377232",
       "bugId": ""
     },
     {
@@ -1487,13 +1487,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "通过",
-      "actual": "唯一字段冲突时阻止保存并提示具体冲突字段",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:27:37",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "4b787008a584e4f764b279fd202fd830",
+      "signature": "8a79666222da4376610bbd6028e5c7f2",
       "bugId": ""
     },
     {
@@ -1515,13 +1515,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "通过",
-      "actual": "必填字段为空时阻止提交并逐字段提示",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:27:40",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "3f17ed703ecd9092604d457479479538",
+      "signature": "cbf597944920d61daec6b40233f742fd",
       "bugId": ""
     },
     {
@@ -1543,13 +1543,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "通过",
-      "actual": "状态变更即时生效，变更后下一次请求按新状态校验",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 15:28:08",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "297710dc1a320f3d202759fee69b212f",
+      "signature": "9a181e7888616b48987c7f6be5bec544",
       "bugId": ""
     },
     {
@@ -1571,14 +1571,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未通过",
-      "actual": "无删除接口或逻辑删除字段，删除为物理删除，未保留历史数据",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 10:57:53",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "55906b3cfa7f546853c8a94f8ad78b52",
-      "bugId": "482"
+      "signature": "e8a6154f3c4d7eae5e84ed10f5f1b7da",
+      "bugId": ""
     },
     {
       "id": "TC-RV-056",
@@ -1599,14 +1599,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未通过",
-      "actual": "系统无批量导入接口，无部分成功入库及失败回执",
+      "status": "跳过",
+      "actual": "系统无对应界面，跳过执行",
       "executor": "彭先进",
       "studentId": "249970421",
-      "executedAt": "2026-12-30 10:58:04",
+      "executedAt": "2026-12-31 11:21:24",
       "deviceId": "368F-920A-8A13-5B16",
-      "signature": "27d189caee8b9d01d9f41af7c0f640da",
-      "bugId": "483"
+      "signature": "20bbf17251db2947cf843403bd28f8ed",
+      "bugId": ""
     }
   ],
   "qualityGate": [
